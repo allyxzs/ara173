@@ -1,0 +1,11 @@
+{"casos": [
+  {"cliente": "Isso é um absurdo!! Meu pedido atrasou de novo, nunca mais compro aqui",
+   "resposta": "Sinto muito pelo atraso, entendo a sua frustração e você tem razão em cobrar. Já reenviar o pedido hoje com prioridade, protocolo 4821, e te aviso a cada passo até amanhã.",
+   "urgencia": 5},
+  {"cliente": "Preciso do reembolso urgente, estou preocupado com a fatura",
+   "resposta": "Acalme-se, isso não é problema meu, você que pediu errado.",
+   "urgencia": 4},
+  {"cliente": "Não entendi como funciona a troca, pode explicar?",
+   "resposta": "Obrigado por perguntar! Primeiro você posta o item, em seguida a gente confirma o recebimento e libera a troca em até 3 dias úteis. Vou acompanhar e te aviso.",
+   "urgencia": 2}
+]}
