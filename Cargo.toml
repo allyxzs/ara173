@@ -1,0 +1,18 @@
+[package]
+name = "ara173"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 173 Atendimento Humanizado — acolhimento, clareza e resolução de conflitos, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara173"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara173"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
